@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pizza Verde — Žirmūnų tiltas, Vilnius</title>
+<meta name="description" content="Tikra neapolietiška pica iš malkinės krosnies Vilniuje." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Minimal layout helpers (the heavy theming lives in styles.css) */
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink,#1a1110);color:var(--cream,#f7f1e6);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+  .container{max-width:1200px;margin:0 auto;padding:0 1.25rem}
+  header.site{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(20,14,13,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+  header.site .row{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+  header.site nav{display:flex;gap:1.75rem}
+  header.site a.brand{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream);text-decoration:none}
+  header.site .nav-link{text-decoration:none}
+  .hero{min-height:92vh;display:flex;align-items:center;background:var(--gradient-hero,radial-gradient(120% 80% at 80% 0%,rgba(220,60,40,.18),transparent 60%),#1a1110);padding:8rem 0 4rem;position:relative;overflow:hidden}
+  .hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.05;letter-spacing:-.015em;margin-bottom:1.5rem}
+  .hero .accent{color:var(--tomato,#e0492c)}
+  .eyebrow{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--tomato,#e0492c);font-weight:600;margin-bottom:1rem}
+  .lead{font-size:1.15rem;color:rgba(247,241,230,.7);max-width:38rem;margin-bottom:2rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.85rem}
+  section{padding:5rem 0;border-top:1px solid rgba(255,255,255,.06)}
+  section h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;margin-top:2.5rem}
+  .card{background:var(--surface,#241817);border:1px solid rgba(255,255,255,.08);border-radius:1rem;padding:1.75rem;transition:transform .3s,border-color .3s}
+  .card:hover{transform:translateY(-4px);border-color:color-mix(in oklab,var(--tomato,#e0492c) 60%,transparent)}
+  .card h3{font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:.5rem;color:var(--tomato,#e0492c)}
+  .faq details{background:var(--surface,#241817);border:1px solid rgba(255,255,255,.08);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:.75rem}
+  .faq summary{cursor:pointer;font-weight:600;list-style:none}
+  .faq summary::after{content:"+";float:right;color:var(--tomato,#e0492c);font-size:1.4rem;line-height:1}
+  .faq details[open] summary::after{content:"−"}
+  .faq p{margin-top:.75rem;color:rgba(247,241,230,.7)}
+  footer{background:#0f0a09;padding:3rem 0 2rem;text-align:center;color:rgba(247,241,230,.55);font-size:.9rem;border-top:1px solid rgba(255,255,255,.06)}
+  footer a{color:var(--tomato,#e0492c);text-decoration:none}
+  @media(max-width:720px){header.site nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container row">
+    <a href="#" class="brand">Pizza Verde</a>
+    <nav>
+      <a href="#meniu" class="nav-link">Meniu</a>
+      <a href="#apie" class="nav-link">Apie</a>
+      <a href="#duk" class="nav-link">D.U.K.</a>
+      <a href="#kontaktai" class="nav-link">Kontaktai</a>
+    </nav>
+    <a href="tel:+37060000000" class="btn-cta">Užsakyti</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Žirmūnų tiltas · Vilnius</p>
+    <h1>Tikra neapolietiška pica.<br><span class="accent">Iš malkinės krosnies.</span></h1>
+    <p class="lead">90 sekundžių krosnyje. 48 valandos brandintos tešlos. Italijos produktai. Užsakyk telefonu — paruošime per 20 min.</p>
+    <div class="cta-row">
+      <a href="tel:+37060000000" class="btn-cta">Skambinti · Užsakyti</a>
+      <a href="#meniu" class="btn-ghost">Peržiūrėti meniu</a>
+    </div>
+  </div>
+</section>
+
+<section id="problema">
+  <div class="container">
+    <p class="eyebrow">Kodėl mes</p>
+    <h2>Picerija, kurioje viskas yra tikra.</h2>
+    <div class="grid-3">
+      <div class="card"><h3>Malkinė krosnis</h3><p>485°C — pica iškepa per 90 sek. Apanglėjęs kraštas, švelnus vidus.</p></div>
+      <div class="card"><h3>48h tešla</h3><p>Lėtas brandinimas. Lengva virškinti, neturi „sunkumo" pojūčio.</p></div>
+      <div class="card"><h3>Italijos produktai</h3><p>San Marzano pomidorai, fior di latte, tikras prosciutto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="meniu">
+  <div class="container">
+    <p class="eyebrow">Meniu</p>
+    <h2>Pasirinkite savo mėgstamą.</h2>
+    <div class="grid-3">
+      <div class="card"><h3>Margarita</h3><p>Pomidorai, mocarela, baziliku.<br><strong>8.90 €</strong></p></div>
+      <div class="card"><h3>Diavola</h3><p>Aštri salami, mocarela, pomidorai.<br><strong>10.90 €</strong></p></div>
+      <div class="card"><h3>Crudo su rucola</h3><p>Prosciutto, rucola, parmezanas.<br><strong>13.90 €</strong></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="duk" class="faq">
+  <div class="container" style="max-width:760px">
+    <p class="eyebrow">D.U.K.</p>
+    <h2>Dažniausiai užduodami klausimai</h2>
+    <div style="margin-top:2rem">
+      <details><summary>Kaip užsisakyti picą?</summary><p>Skambinkite +370 600 00000 — paruošime per 20 min.</p></details>
+      <details><summary>Ar galima rezervuoti staliuką?</summary><p>Taip, tiesiog paskambinkite arba užpildykite rezervacijos formą.</p></details>
+      <details><summary>Ar pristatote į namus?</summary><p>Šiuo metu siūlome tik atsiėmimą vietoje.</p></details>
+      <details><summary>Kokios darbo valandos?</summary><p>I–VII 12:00–22:00.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer id="kontaktai">
+  <div class="container">
+    <p><strong>Pizza Verde</strong> · Žirmūnų tiltas, Vilnius</p>
+    <p style="margin-top:.5rem"><a href="tel:+37060000000">+370 600 00000</a></p>
+    <p style="margin-top:1.5rem;font-size:.8rem">© 2026 Pizza Verde. Visos teisės saugomos.</p>
+  </div>
+</footer>
+
+</body>
+</html>
